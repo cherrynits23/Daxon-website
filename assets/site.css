@@ -566,9 +566,9 @@ img { display: block; max-width: 100%; }
 
     right: 7%;
 
-    top: 50%;
+    top: 40%;
 
-    transform: translateY(-50%);
+    transform: translateY(-40%);
 
     perspective: 1000px;
 
