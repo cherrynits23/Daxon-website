@@ -1,0 +1,3 @@
+GROQ_API_KEY=replace-with-your-new-groq-key
+GROQ_MODEL=llama-3.3-70b-versatile
+ENQUIRY_WEBHOOK_URL=https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec
