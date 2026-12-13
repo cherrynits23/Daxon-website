@@ -184,7 +184,8 @@ IMPORTANT RULES:
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          model: env.GROQ_MODEL || "llama-3.3-70b-versatile",
+          // model: env.GROQ_MODEL || "llama-3.3-70b-versatile",
+          model: env.GROQ_MODEL || "openai/gpt-oss-120b",
           temperature: 0.4,
           max_tokens: 450,
           messages: [
