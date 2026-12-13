@@ -1,4 +1,44 @@
+
+
 {
+  
+"faqs": {[
+  {
+    "id": "company",
+    "keywords": ["about daxon", "about company", "who are you", "company profile"],
+    "answer": "Daxon Pharmaceuticals Private Limited is an Indian pharmaceutical company headquartered in Hyderabad, Telangana. DAXON PHARMA focuses on quality, patient safety and ethical pharmaceutical practices."
+  },
+  {
+    "id": "contact",
+    "keywords": ["contact", "phone number", "email address", "reach company"],
+    "answer": "You can contact DAXON PHARMA at +91 94940 84733 or daxonpharmaceuticals@gmail.com."
+  },
+  {
+    "id": "odocid",
+    "keywords": ["odocid 40", "odocid-40"],
+    "answer": "ODOCID 40 contains Pantoprazole Sodium IP equivalent to Pantoprazole 40 mg. It is supplied as gastro-resistant tablets in a 10 × 10 Alu-Alu pack of 100 tablets. It is a Schedule H prescription medicine."
+  },
+  {
+    "id": "odocid-dsr",
+    "keywords": ["odocid dsr"],
+    "answer": "ODOCID DSR contains Pantoprazole 40 mg enteric-coated with Domperidone 30 mg sustained-release. It is supplied as capsules in a 10 × 10 Alu-Alu pack of 100 capsules. It is a Schedule H prescription medicine."
+  },
+  {
+    "id": "jutro",
+    "keywords": ["jutro 40", "jutro-40"],
+    "answer": "JUTRO 40 contains Esomeprazole Magnesium Trihydrate IP equivalent to Esomeprazole 40 mg. It is supplied as enteric-coated tablets in a 10 × 10 Alu-Alu pack of 100 tablets. It is a Schedule H prescription medicine."
+  },
+  {
+    "id": "careers",
+    "keywords": ["jobs", "career", "medical representative vacancy"],
+    "answer": "DAXON PHARMA accepts applications for Medical Representative opportunities across Telangana and Andhra Pradesh. Please email daxonpharmaceuticals@gmail.com."
+  },
+  {
+    "id": "distributor",
+    "keywords": ["distributor", "stockist", "dealership", "business partnership"],
+    "answer": "For distributor and stockist enquiries, contact DAXON PHARMA at +91 94940 84733 or daxonpharmaceuticals@gmail.com."
+  }
+]},
   "company": {
     "name": "Daxon Pharmaceuticals Private Limited",
     "brand": "DAXON PHARMA",
