@@ -1,0 +1,153 @@
+{
+  "company": {
+    "name": "Daxon Pharmaceuticals Private Limited",
+    "brand": "DAXON PHARMA",
+    "tagline": "Switch On for Good Health",
+    "hero": "Trusted Gastrointestinal & Everyday Healthcare Solutions",
+    "description": "Founded on over a decade of frontline clinical and pharmaceutical experience, Daxon Pharmaceuticals Private Limited delivers quality-focused formulations designed around patient safety and physician confidence.",
+    "incorporation": "June 2025",
+    "cin": "U21001TS2025PTC200521",
+    "headquarters": "Hyderabad, Telangana, India",
+    "registered_office": "H. No. 8-43/5/65, Flat No. G 3-B, West Balaji Hills, Boduppal, Ghatkesar, Hyderabad, Telangana – 500092",
+    "email": "daxonpharmaceuticals@gmail.com",
+    "phone": "+91 94940 84733",
+    "mission": "Provide safe, dependable, quality-assured formulations that support digestive health and well-being.",
+    "vision": "Build a respected, doctor-trusted pharmaceutical brand across India, recognized for safety, ethics and therapeutic responsibility.",
+    "values": [
+      "Quality assurance",
+      "Patient safety",
+      "Clinical understanding",
+      "Ethical practices",
+      "Responsive distribution"
+    ]
+  },
+  "products": [
+    {
+      "id": "odocid-40",
+      "name": "ODOCID 40",
+      "card": "Pantoprazole Sodium IP equivalent to Pantoprazole 40 mg. Gastro-resistant tablets.",
+      "type": "Prescription Formulation",
+      "tagline": "Consistent 24-Hour Acid Control for Everyday Gastric Relief",
+      "ingredient": "Pantoprazole Sodium IP equivalent to Pantoprazole 40 mg",
+      "form": "Gastro-resistant tablets",
+      "pack": "10 × 10 Alu-Alu (100 tablets)",
+      "schedule": "Schedule H",
+      "indications_draft": [
+        "GERD / erosive esophagitis",
+        "Peptic ulcer disease",
+        "NSAID-induced gastritis / acid prophylaxis",
+        "Zollinger–Ellison / hypersecretory conditions"
+      ]
+    },
+    {
+      "id": "odocid-dsr",
+      "name": "ODOCID DSR",
+      "card": "Pantoprazole 40 mg enteric-coated with Domperidone 30 mg sustained-release.",
+      "type": "Prescription Formulation",
+      "tagline": "Proven Acid Suppression Paired with All-Day Motility Relief",
+      "ingredient": "Pantoprazole 40 mg enteric-coated + Domperidone 30 mg sustained-release",
+      "form": "Capsules",
+      "pack": "10 × 10 Alu-Alu (100 capsules)",
+      "schedule": "Schedule H",
+      "indications_draft": [
+        "GERD with nausea / vomiting",
+        "Acid-peptic disorders with dyspepsia, bloating or sour eructation",
+        "Drug-induced gastritis / reflux",
+        "Delayed gastric emptying / motility disturbances"
+      ]
+    },
+    {
+      "id": "jutro-40",
+      "name": "JUTRO 40",
+      "card": "Esomeprazole Magnesium Trihydrate IP equivalent to Esomeprazole 40 mg.",
+      "type": "Prescription Formulation",
+      "tagline": "Advanced Isomeric Precision for Rapid Acid Relief",
+      "ingredient": "Esomeprazole Magnesium Trihydrate IP equivalent to Esomeprazole 40 mg",
+      "form": "Enteric-coated tablets",
+      "pack": "10 × 10 Alu-Alu (100 tablets)",
+      "schedule": "Schedule H",
+      "indications_draft": [
+        "Moderate / severe GERD",
+        "Healing and maintenance of erosive esophagitis",
+        "H. pylori eradication only with appropriate antibiotics",
+        "NSAID-associated gastric ulcer risk reduction"
+      ]
+    },
+    {
+      "id": "jutro-d40",
+      "name": "JUTRO D40",
+      "card": "Esomeprazole 40 mg enteric-coated with Domperidone 30 mg sustained-release.",
+      "type": "Prescription Formulation",
+      "tagline": "High-Potency Acid Control and Prokinetic Action for Refractory Reflux",
+      "ingredient": "Esomeprazole 40 mg enteric-coated + Domperidone 30 mg sustained-release",
+      "form": "Capsules",
+      "pack": "10 × 10 Alu-Alu (100 capsules)",
+      "schedule": "Schedule H",
+      "indications_draft": [
+        "Refractory GERD",
+        "Functional dyspepsia",
+        "Reflux esophagitis with nausea, bloating, belching or early satiety",
+        "Diabetic gastroparesis / delayed gastric emptying"
+      ]
+    },
+    {
+      "id": "citofizz",
+      "name": "CITOFIZZ",
+      "card": "Jeera-flavoured effervescent antacid granules in a 5 g single-dose sachet.",
+      "type": "OTC Product",
+      "tagline": "Refreshing, Fast-Acting Relief from Acidity, Gas, and Bloating",
+      "ingredient": "Active salt composition not supplied; confirm against the approved product label.",
+      "form": "Jeera-flavoured effervescent antacid granules",
+      "pack": "5 g single-dose sachets; box of 30 / countertop dispenser",
+      "schedule": "OTC",
+      "indications_draft": [
+        "User-provided digestive-care indications require approved label review."
+      ]
+    }
+  ],
+  "careers": {
+    "role": "Medical Representative",
+    "locations": [
+      "Telangana",
+      "Andhra Pradesh"
+    ],
+    "qualifications": [
+      "B.Sc",
+      "B.ZC",
+      "B.Pharmacy",
+      "D.Pharmacy",
+      "Any graduate with communication skills"
+    ],
+    "experience": "Freshers and experienced candidates may apply",
+    "preferred_age": "Under 28 years (company-supplied preference; review hiring policy before publication)",
+    "compensation": "Fixed salary, daily field allowances and incentives",
+    "apply": "Email daxonpharmaceuticals@gmail.com or submit the website enquiry form."
+  },
+  "enquiries": {
+    "types": [
+      "Distributor",
+      "Stockist",
+      "Medical Representative Job",
+      "Product Enquiry",
+      "General Enquiry"
+    ],
+    "contact_phone": "+91 94940 84733",
+    "contact_email": "daxonpharmaceuticals@gmail.com"
+  },
+  "chatbot_safety": {
+    "allowed": [
+      "Company overview, address and contact details",
+      "Product names, ingredients, dosage forms, pack information and regulatory category exactly as listed",
+      "Career and distributor enquiry process"
+    ],
+    "not_allowed": [
+      "Diagnosis or triage",
+      "Prescribing, dosage or administration advice",
+      "Recommending a medicine for an individual",
+      "Advising medicine switches, combinations or stopping treatment",
+      "Unsupported efficacy, safety, superiority or outcome claims"
+    ],
+    "response_rule": "For medical, symptom, dosage, contraindication, interaction or treatment questions, do not give advice. Refer the user to a registered medical practitioner or pharmacist.",
+    "review_note": "Supplied indications and promotional taglines are draft material and must be checked against approved product labels and applicable regulatory requirements before public display."
+  }
+}
