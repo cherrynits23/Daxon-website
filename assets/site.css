@@ -38,6 +38,10 @@ body {
 
     font-family: 'DM Sans', sans-serif;
 
+    -webkit-text-size-adjust: 100%;
+    
+    text-rendering: optimizeLegibility;
+
     color: var(--text);
 
     background: var(--white);
@@ -166,7 +170,7 @@ img { display: block; max-width: 100%; }
 
     align-items: center;
 
-    gap: 10px;
+    gap: 12px;
 
 }
 
@@ -174,9 +178,9 @@ img { display: block; max-width: 100%; }
 
 .logo-mark {
 
-    width: 39px;
+    width: 44px;
 
-    height: 39px;
+    height: 44px;
 
     border: 2px solid var(--gold);
 
@@ -188,7 +192,9 @@ img { display: block; max-width: 100%; }
 
     color: var(--gold);
 
-    font-size: 21px;
+    font-size: 23px;
+
+    flex-shrink: 0;
 
 }
 
@@ -584,10 +590,12 @@ img { display: block; max-width: 100%; }
 
     position: absolute;
 
-    width: 340px;
+    /* width: 340px;
 
-    height: 340px;
+    height: 340px; */
 
+    width: 370px;
+    height: 370px;
     border: 1px solid rgba(52,121,181,.18);
 
     border-radius: 50%;
@@ -632,9 +640,11 @@ img { display: block; max-width: 100%; }
 
     position: absolute;
 
-    width: 290px;
+    /* width: 0px;
 
-    height: 290px;
+    height: 290px; */
+    width: 320px;
+    height: 320px;
 
     border-radius: 50%;
 
@@ -684,11 +694,13 @@ img { display: block; max-width: 100%; }
 
     left: 92px;
 
-    transform: rotate(-9deg) rotateY(-15deg);
+    /* transform: rotate(-9deg) rotateY(-15deg); */
 
-    transform-style: preserve-3d;
+    /* transform-style: preserve-3d; */
 
     animation: bottleFloat 5s ease-in-out infinite;
+    transform: rotate(-9deg) rotateY(-15deg) scale(1.18);
+    transform-origin: center top;
 
 }
 
@@ -1925,8 +1937,17 @@ img { display: block; max-width: 100%; }
     outline: none;
 
     background: #FCFDFE;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #24384B;
+    background: #FFFFFF;
+    opacity: 1;
+    filter: none;
 
     color: var(--text);
+
+    font-family: 'DM Sans', sans-serif;
 
 }
 
@@ -2356,10 +2377,10 @@ footer h3, footer h4 { color: white; }
 
 .bottle-stage {
 
-    width: 300px;
-
-    height: 360px;
-
+    width: 440px;
+    height: 560px;
+    right: 5%;
+    top: calc(50% - 35px);
     top: auto;
 
     bottom: -4px;
