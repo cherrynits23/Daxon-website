@@ -25,8 +25,53 @@ communication skills</li>
 <li>Fixed salary, daily field allowances and incentives</li>
 </ul>
 </div>
-<a class="btn btn-primary" href="#enquiry" style="margin-top:25px;">Apply /
-Enquire ↗</a>
+
 </div>
 </div>
-</section><footer><div class="container"><div class="footer-grid"><div class="footer-about"><h3 style="letter-spacing:2px;">DAXON PHARMA</h3><p>Switch On for Good Health. Focused on quality-driven gastrointestinal and everyday healthcare formulations.</p><p style="margin-top:15px;">CIN: U21001TS2025PTC200521</p></div><div><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquiry</a></li></ul></div><div><h4>Contact</h4><ul class="footer-links"><li><a href="tel:+919494084733">+91 94940 84733</a></li><li><a href="mailto:daxonpharmaceuticals@gmail.com">Email Us</a></li><li><a href="enquiry.html">Business Enquiry</a></li></ul></div></div><div class="footer-bottom"><span>© <span id="year"></span> DAXON PHARMA. All rights reserved.</span><span>Switch On for Good Health.</span></div></div></footer><div class="chat-window" id="chatWindow"><div class="chat-header"><strong>Daxon Pharma Assistant</strong><p>Company and product information assistance</p></div><div class="chat-messages" id="chatMessages"><div class="chat-message">Hello! Welcome to DAXON PHARMA. Ask me about our company, product portfolio, business enquiries or career opportunities.</div></div><div class="chat-input"><input id="chatInput" type="text" maxlength="600" placeholder="Type your question..." aria-label="Chat message"><button id="chatSend" aria-label="Send message">➤</button></div></div><button class="chat-button" id="chatButton" aria-label="Open chat">✦</button><div class="product-modal" id="productModal" aria-hidden="true"><div class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="productModalTitle"><button class="product-modal-close" id="productModalClose" aria-label="Close product details">×</button><span class="section-label">DAXON PHARMA PRODUCT INFORMATION</span><h2 id="productModalTitle"></h2><p id="productModalSummary"></p><div class="product-detail-list" id="productDetailList"></div><div class="product-modal-note">Prescription product details are for healthcare-professional reference and must be checked against the approved label. This website and chatbot do not provide diagnosis, prescribing, dosage or treatment advice. Consult a registered medical practitioner.</div></div></div><script src="assets/site.js" defer></script></body></html>
+<div class="container career-application-wrap" id="career-application">
+  <div class="career-application-intro reveal">
+    <span class="section-label">Join our team</span>
+    <h2 class="section-heading">Apply for a career at DAXON</h2>
+    <p class="section-description">Interested in the Medical Representative opportunity? Complete the form below and attach your latest resume. Our team will review your application and contact you if your profile matches the role.</p>
+  </div>
+  <div class="form-card career-application-card reveal">
+    <h3>Career Application Form</h3>
+    <p>All fields are required. Accepted resume formats: PDF, DOC and DOCX (maximum 5 MB).</p>
+    <form id="careerForm" enctype="multipart/form-data">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="careerName">Full Name *</label>
+          <input id="careerName" name="name" type="text" placeholder="Your full name" maxlength="100" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="careerPhone">Mobile Number *</label>
+          <input id="careerPhone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national" required>
+        </div>
+        <div class="form-group">
+          <label for="careerLocation">Current Location *</label>
+          <input id="careerLocation" name="location" type="text" placeholder="City, State" maxlength="120" required>
+        </div>
+        <div class="form-group">
+          <label for="careerQualification">Qualification *</label>
+          <select id="careerQualification" name="qualification" required>
+            <option value="">Select your qualification</option>
+            <option>B.Sc</option><option>B.ZC</option><option>B.Pharmacy</option><option>D.Pharmacy</option><option>Other Graduate</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="careerResume">Upload Resume *</label>
+          <input id="careerResume" name="resume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+          <small class="file-help">PDF, DOC or DOCX · Maximum file size 5 MB</small>
+        </div>
+        <div class="form-group career-honeypot" aria-hidden="true">
+          <label for="careerWebsite">Leave this field empty</label>
+          <input id="careerWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Application ↗</button>
+      <p id="careerFormMessage" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+</section><footer><div class="container"><div class="footer-grid"><div class="footer-about"><h3 style="letter-spacing:2px;">DAXON PHARMA</h3><p>Switch On for Good Health. Focused on quality-driven gastrointestinal and everyday healthcare formulations.</p><p style="margin-top:15px;">CIN: U21001TS2025PTC200521</p></div><div><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquiry</a></li></ul></div><div><h4>Contact</h4><ul class="footer-links"><li><a href="tel:+919494084733">+91 94940 84733</a></li><li><a href="mailto:daxonpharmaceuticals@gmail.com">Email Us</a></li><li><a href="enquiry.html">Business Enquiry</a></li></ul></div></div><div class="footer-bottom"><span>© <span id="year"></span> DAXON PHARMA. All rights reserved.</span><span>Switch On for Good Health.</span></div></div></footer><div class="chat-window" id="chatWindow"><div class="chat-header"><strong>Daxon Pharma Assistant</strong><p>Company and product information assistance</p></div><div class="chat-messages" id="chatMessages"><div class="chat-message">Hello! Welcome to DAXON PHARMA. Ask me about our company, product portfolio, business enquiries or career opportunities.</div></div><div class="chat-input"><input id="chatInput" type="text" maxlength="600" placeholder="Type your question..." aria-label="Chat message"><button id="chatSend" aria-label="Send message">➤</button></div></div><button class="chat-button" id="chatButton" aria-label="Open chat">✦</button><div class="product-modal" id="productModal" aria-hidden="true"><div class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="productModalTitle"><button class="product-modal-close" id="productModalClose" aria-label="Close product details">×</button><span class="section-label">DAXON PHARMA PRODUCT INFORMATION</span><h2 id="productModalTitle"></h2>
+<p id="productModalSummary"></p><div class="product-detail-list" id="productDetailList"></div><div class="product-modal-note">Prescription product details are for healthcare-professional reference and must be checked against the approved label. This website and chatbot do not provide diagnosis, prescribing, dosage or treatment advice. Consult a registered medical practitioner.</div></div></div><script src="assets/site.js" defer></script></body></html>
