@@ -2,7 +2,7 @@
 
 {
   
-"faqs": {[
+"faqs": [
   {
     "id": "company",
     "keywords": ["about daxon", "about company", "who are you", "company profile"],
@@ -38,7 +38,7 @@
     "keywords": ["distributor", "stockist", "dealership", "business partnership"],
     "answer": "For distributor and stockist enquiries, contact DAXON PHARMA at +91 94940 84733 or daxonpharmaceuticals@gmail.com."
   }
-]},
+],
   "company": {
     "name": "Daxon Pharmaceuticals Private Limited",
     "brand": "DAXON PHARMA",
